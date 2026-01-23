@@ -47,7 +47,7 @@ latest_defect_stats = {cls: {"percent": 0.0, "count": 0} for cls in CLASS_ORDER}
 # ===============================
 # Gemini 설정
 # ===============================
-GEMINI_API_KEY = "AIzaSyCvNlta9LE2SQWe0qodnrIsMTPXG1MKkfM"
+GEMINI_API_KEY = "개별 google ai api 기입 필요"
 gemini_client = genai.Client(api_key=GEMINI_API_KEY)
 
 GEMINI_CACHE = {}
@@ -55,7 +55,7 @@ GEMINI_CACHE = {}
 # ===============================
 # Arduino 설정
 # ===============================
-ARDUINO_PORT = "COM5"
+ARDUINO_PORT = "COM5" # 개별 com 확인 필요
 ARDUINO_BAUD = 9600
 
 arduino_enabled = True
