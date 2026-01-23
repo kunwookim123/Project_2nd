@@ -1,0 +1,15 @@
+[2026-01-14 09:38:04] 소스: Live | 결과: WARNING: Anomaly Solar Panel, Snow
+[2026-01-14 09:38:05] 소스: Live | 결과: WARNING: Snow
+[2026-01-14 09:38:06] 소스: Live | 결과: WARNING: Anomaly Solar Panel, Snow
+[2026-01-14 09:38:07] 소스: Live | 결과: WARNING: Snow
+[2026-01-14 09:38:08] 소스: Live | 결과: WARNING: Anomaly Solar Panel, Snow
+[2026-01-14 09:38:08] 소스: Live | 결과: WARNING: Snow
+[2026-01-14 09:38:09] 소스: Live | 결과: WARNING: Anomaly Solar Panel, Snow
+[2026-01-14 09:38:10] 소스: Live | 결과: WARNING: Snow
+[2026-01-14 09:38:10] 소스: Live | 결과: WARNING: Anomaly Solar Panel, Snow
+[2026-01-14 09:38:10] 소스: Live | 결과: WARNING: Snow
+[2026-01-14 09:38:11] 소스: Live | 결과: WARNING: Anomaly Solar Panel, Snow
+[2026-01-14 09:38:12] 소스: Live | 결과: WARNING: Snow
+[2026-01-14 09:38:13] 소스: Live | 결과: WARNING: Anomaly Solar Panel, Snow, Surface Contaminants
+[2026-01-14 09:38:22] 소스: 4.jpg | 결과: WARNING: Anomaly Solar Panel, Structural Damage
+[2026-01-14 09:38:31] 소스: 1.jpg | 결과: WARNING: Anomaly Solar Panel, Surface Contaminants

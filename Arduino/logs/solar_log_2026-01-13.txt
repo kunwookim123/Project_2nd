@@ -1,0 +1,14 @@
+[2026-01-13 10:42:05] 소스: 6.jpg | 결과: NORMAL
+[2026-01-13 10:45:11] 소스: 1.jpg | 결과: WARNING: Anomaly Solar Panel, Surface Contaminants
+[2026-01-13 10:45:35] 소스: 1.jpg | 결과: WARNING: Anomaly Solar Panel, Surface Contaminants
+[2026-01-13 10:45:38] 소스: 2.jpg | 결과: WARNING: Anomaly Solar Panel, Snow
+[2026-01-13 10:45:41] 소스: 3.jpg | 결과: WARNING: Anomaly Solar Panel, Surface Contaminants
+[2026-01-13 10:45:42] 소스: 4.jpg | 결과: WARNING: Anomaly Solar Panel, Structural Damage
+[2026-01-13 10:45:44] 소스: 5.jpg | 결과: WARNING: Surface Contaminants
+[2026-01-13 10:45:45] 소스: 6.jpg | 결과: NORMAL
+[2026-01-13 11:48:44] 소스: 1.jpg | 결과: WARNING: Anomaly Solar Panel, Surface Contaminants
+[2026-01-13 11:48:54] 소스: 2.jpg | 결과: WARNING: Anomaly Solar Panel, Snow
+[2026-01-13 11:48:59] 소스: 3.jpg | 결과: WARNING: Anomaly Solar Panel, Surface Contaminants
+[2026-01-13 11:49:01] 소스: 4.jpg | 결과: WARNING: Anomaly Solar Panel, Structural Damage
+[2026-01-13 11:49:02] 소스: 5.jpg | 결과: WARNING: Surface Contaminants
+[2026-01-13 11:49:03] 소스: 6.jpg | 결과: NORMAL

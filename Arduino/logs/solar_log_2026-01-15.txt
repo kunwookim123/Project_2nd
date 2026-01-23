@@ -1,0 +1,75 @@
+[2026-01-15 12:48:49] 소스: 6.jpg | 결과: NORMAL
+[2026-01-15 12:53:49] 소스: Live | 결과: WARNING (ALARM ON)
+[2026-01-15 12:53:52] 소스: Live | 결과: WARNING (SILENT)
+[2026-01-15 12:54:03] 소스: 1.jpg | 결과: WARNING (SILENT)
+[2026-01-15 12:54:12] 소스: 1.jpg | 결과: WARNING (SILENT)
+[2026-01-15 12:54:13] 소스: 2.jpg | 결과: WARNING (SILENT)
+[2026-01-15 12:54:14] 소스: 3.jpg | 결과: WARNING (SILENT)
+[2026-01-15 12:54:15] 소스: 4.jpg | 결과: WARNING (SILENT)
+[2026-01-15 12:54:15] 소스: 5.jpg | 결과: WARNING (SILENT)
+[2026-01-15 12:54:16] 소스: 6.jpg | 결과: NORMAL
+[2026-01-15 12:54:54] 소스: 1.jpg | 결과: WARNING (SILENT)
+[2026-01-15 12:54:56] 소스: 2.jpg | 결과: WARNING (SILENT)
+[2026-01-15 12:54:57] 소스: 3.jpg | 결과: WARNING (SILENT)
+[2026-01-15 12:54:59] 소스: 4.jpg | 결과: WARNING (SILENT)
+[2026-01-15 12:55:00] 소스: 5.jpg | 결과: WARNING (SILENT)
+[2026-01-15 12:55:01] 소스: 6.jpg | 결과: NORMAL
+[2026-01-15 12:59:10] 소스: 1.jpg | 결과: WARNING (ALARM ON)
+[2026-01-15 12:59:13] 소스: 1.jpg | 결과: WARNING (SILENT)
+[2026-01-15 13:01:37] 소스: 1.jpg | 결과: WARNING (ALARM ON)
+[2026-01-15 13:01:40] 소스: 1.jpg | 결과: WARNING (SILENT)
+[2026-01-15 13:01:42] 소스: 2.jpg | 결과: WARNING (SILENT)
+[2026-01-15 13:01:47] 소스: 3.jpg | 결과: WARNING (SILENT)
+[2026-01-15 13:01:48] 소스: 4.jpg | 결과: WARNING (SILENT)
+[2026-01-15 13:01:49] 소스: 5.jpg | 결과: WARNING (SILENT)
+[2026-01-15 13:01:51] 소스: 6.jpg | 결과: NORMAL
+[2026-01-15 13:01:52] 소스: 1.jpg | 결과: WARNING (SILENT)
+[2026-01-15 13:01:54] 소스: 2.jpg | 결과: WARNING (SILENT)
+[2026-01-15 13:01:54] 소스: 3.jpg | 결과: WARNING (SILENT)
+[2026-01-15 13:01:55] 소스: 4.jpg | 결과: WARNING (SILENT)
+[2026-01-15 13:01:56] 소스: 5.jpg | 결과: WARNING (SILENT)
+[2026-01-15 13:01:56] 소스: 6.jpg | 결과: NORMAL
+[2026-01-15 13:01:57] 소스: 1.jpg | 결과: WARNING (SILENT)
+[2026-01-15 13:01:58] 소스: 2.jpg | 결과: WARNING (SILENT)
+[2026-01-15 13:01:59] 소스: 3.jpg | 결과: WARNING (SILENT)
+[2026-01-15 13:01:59] 소스: 2.jpg | 결과: WARNING (SILENT)
+[2026-01-15 13:02:00] 소스: 1.jpg | 결과: WARNING (SILENT)
+[2026-01-15 13:02:01] 소스: 2.jpg | 결과: WARNING (SILENT)
+[2026-01-15 13:02:02] 소스: 3.jpg | 결과: WARNING (SILENT)
+[2026-01-15 13:02:03] 소스: 4.jpg | 결과: WARNING (SILENT)
+[2026-01-15 13:02:03] 소스: 5.jpg | 결과: WARNING (SILENT)
+[2026-01-15 13:02:04] 소스: 6.jpg | 결과: NORMAL
+[2026-01-15 13:02:05] 소스: 1.jpg | 결과: WARNING (SILENT)
+[2026-01-15 13:02:05] 소스: 2.jpg | 결과: WARNING (SILENT)
+[2026-01-15 13:02:06] 소스: 1.jpg | 결과: WARNING (SILENT)
+[2026-01-15 13:02:07] 소스: 6.jpg | 결과: NORMAL
+[2026-01-15 13:02:07] 소스: 1.jpg | 결과: WARNING (SILENT)
+[2026-01-15 13:02:08] 소스: 2.jpg | 결과: WARNING (SILENT)
+[2026-01-15 13:02:09] 소스: 3.jpg | 결과: WARNING (SILENT)
+[2026-01-15 13:02:09] 소스: 2.jpg | 결과: WARNING (SILENT)
+[2026-01-15 13:02:09] 소스: 3.jpg | 결과: WARNING (SILENT)
+[2026-01-15 13:02:09] 소스: 2.jpg | 결과: WARNING (SILENT)
+[2026-01-15 13:02:10] 소스: 3.jpg | 결과: WARNING (SILENT)
+[2026-01-15 13:02:10] 소스: 2.jpg | 결과: WARNING (SILENT)
+[2026-01-15 13:02:10] 소스: 1.jpg | 결과: WARNING (SILENT)
+[2026-01-15 13:02:10] 소스: 6.jpg | 결과: NORMAL
+[2026-01-15 13:02:11] 소스: 5.jpg | 결과: WARNING (SILENT)
+[2026-01-15 13:02:12] 소스: 6.jpg | 결과: NORMAL
+[2026-01-15 13:02:12] 소스: 5.jpg | 결과: WARNING (SILENT)
+[2026-01-15 13:02:13] 소스: 6.jpg | 결과: NORMAL
+[2026-01-15 13:02:13] 소스: 5.jpg | 결과: WARNING (SILENT)
+[2026-01-15 13:02:13] 소스: 6.jpg | 결과: NORMAL
+[2026-01-15 13:02:13] 소스: 5.jpg | 결과: WARNING (SILENT)
+[2026-01-15 13:02:14] 소스: 6.jpg | 결과: NORMAL
+[2026-01-15 13:02:14] 소스: 5.jpg | 결과: WARNING (SILENT)
+[2026-01-15 13:02:14] 소스: 6.jpg | 결과: NORMAL
+[2026-01-15 13:02:15] 소스: 5.jpg | 결과: WARNING (SILENT)
+[2026-01-15 13:02:15] 소스: 6.jpg | 결과: NORMAL
+[2026-01-15 13:02:15] 소스: 5.jpg | 결과: WARNING (SILENT)
+[2026-01-15 13:02:16] 소스: 6.jpg | 결과: NORMAL
+[2026-01-15 13:02:16] 소스: 5.jpg | 결과: WARNING (SILENT)
+[2026-01-15 13:02:16] 소스: 6.jpg | 결과: NORMAL
+[2026-01-15 13:02:17] 소스: 5.jpg | 결과: WARNING (SILENT)
+[2026-01-15 13:02:17] 소스: 6.jpg | 결과: NORMAL
+[2026-01-15 13:02:17] 소스: 5.jpg | 결과: WARNING (SILENT)
+[2026-01-15 13:02:18] 소스: 6.jpg | 결과: NORMAL

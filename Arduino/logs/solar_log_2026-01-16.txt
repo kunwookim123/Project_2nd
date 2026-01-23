@@ -1,0 +1,23 @@
+[2026-01-16 13:14:10] 소스: 1.jpg | 결과: WARNING (ALARM ON)
+[2026-01-16 13:14:15] 소스: 1.jpg | 결과: WARNING (SILENT)
+[2026-01-16 13:14:17] 소스: 2.jpg | 결과: WARNING (SILENT)
+[2026-01-16 13:14:18] 소스: 3.jpg | 결과: WARNING (SILENT)
+[2026-01-16 13:14:20] 소스: 4.jpg | 결과: WARNING (SILENT)
+[2026-01-16 13:14:21] 소스: 3.jpg | 결과: WARNING (SILENT)
+[2026-01-16 13:14:26] 소스: 4.jpg | 결과: WARNING (SILENT)
+[2026-01-16 13:14:28] 소스: 5.jpg | 결과: WARNING (SILENT)
+[2026-01-16 13:14:35] 소스: 6.jpg | 결과: No Object Detected
+[2026-01-16 13:14:47] 소스: 1.jpg | 결과: WARNING (SILENT)
+[2026-01-16 13:14:48] 소스: 2.jpg | 결과: WARNING (SILENT)
+[2026-01-16 13:14:50] 소스: 3.jpg | 결과: WARNING (SILENT)
+[2026-01-16 13:14:52] 소스: 4.jpg | 결과: WARNING (SILENT)
+[2026-01-16 13:21:52] 소스: 6.jpg | 결과: No Object Detected
+[2026-01-16 13:23:37] 소스: 6.jpg | 결과: WARNING (ALARM ON)
+[2026-01-16 13:23:44] 소스: 6.jpg | 결과: WARNING (SILENT)
+[2026-01-16 13:24:08] 소스: 6.jpg | 결과: WARNING (SILENT)
+[2026-01-16 13:24:29] 소스: 6.jpg | 결과: No Object Detected
+[2026-01-16 13:31:57] 소스: 6.jpg | 결과: NORMAL
+[2026-01-16 13:41:48] 소스: 6.jpg | 결과: NORMAL
+[2026-01-16 13:42:20] 소스: 3.jpg | 결과: WARNING (ALARM ON)
+[2026-01-16 13:42:37] 소스: 3.jpg | 결과: WARNING (ALARM ON)
+[2026-01-16 13:42:41] 소스: 3.jpg | 결과: WARNING (SILENT)
