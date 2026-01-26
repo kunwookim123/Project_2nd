@@ -26,7 +26,7 @@ app = Flask(__name__)
 # ===============================
 # YOLO MODEL
 # ===============================
-MODEL_PATH = r"C:\ESG_Project2\Service\weights\best.pt"
+MODEL_PATH = r"C:\ESG_Project2\yolov12s_train_result\weights\best.pt"
 model = YOLO(MODEL_PATH)
 
 CLASS_ORDER = [
@@ -47,7 +47,7 @@ latest_defect_stats = {cls: {"percent": 0.0, "count": 0} for cls in CLASS_ORDER}
 # ===============================
 # Gemini 설정
 # ===============================
-GEMINI_API_KEY = "개별 google ai api 기입 필요"
+GEMINI_API_KEY = "개별 google api key 필요"
 gemini_client = genai.Client(api_key=GEMINI_API_KEY)
 
 GEMINI_CACHE = {}
